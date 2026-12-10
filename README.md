@@ -93,6 +93,7 @@ Read this in [Português (Brasil)](README.pt-BR.md). Prefer a browsable, bilingu
 - [Open Notebook](https://github.com/lfnovo/open-notebook) - Open source alternative to Google's NotebookLM, with FastAPI/SurrealDB backend and Next.js frontend.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Structured text generation library enforcing regex and JSON schemas via token logit masking.
 - [SetFit](https://github.com/huggingface/setfit) - Prompt-free framework for few-shot fine-tuning of sentence transformers on small labeled datasets.
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) - Lean 4 workbench for agent-assisted mathematical research with human review of formal statements and independent checks of completed proofs against the original goals.
 
 ## Inspiring Organizations
 

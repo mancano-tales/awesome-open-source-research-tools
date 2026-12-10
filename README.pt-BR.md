@@ -93,6 +93,7 @@ Leia a versão em [Inglês](README.md). Prefere uma página interativa e bilíng
 - [Open Notebook](https://github.com/lfnovo/open-notebook) - Alternativa de código aberto ao NotebookLM do Google, desenvolvida no Brasil com backend em FastAPI/SurrealDB e interface Next.js.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Biblioteca de geração estruturada que garante gramáticas regulares e esquemas JSON via mascaramento de logits em tempo de inferência.
 - [SetFit](https://github.com/huggingface/setfit) - Framework para fine-tuning eficiente de Sentence Transformers com poucas amostras rotuladas, sem necessidade de prompts.
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) - Ambiente em Lean 4 para pesquisa matemática com agentes, revisão humana de enunciados formais e verificação independente das provas em relação aos objetivos originais.
 
 ## Organizações Inspiradoras
 
