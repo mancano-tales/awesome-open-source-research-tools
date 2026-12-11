@@ -904,6 +904,27 @@
       ]
     },
     {
+      "id": "ai-science-tracker",
+      "name": "AI Science Tracker",
+      "url": "https://github.com/marcello-pichini/ai-science-tracker",
+      "categoryId": "ai-tooling",
+      "country": "GLOBAL",
+      "maintainer": {
+        "name": "Marcello Pichini",
+        "url": "https://github.com/marcello-pichini"
+      },
+      "institution": null,
+      "description": {
+        "en": "Catalog of AI-enabled scientific findings with original-source links and notes on how results were tested. Offers a read-only API and MCP endpoint for research workflows.",
+        "pt": "Catálogo de resultados científicos obtidos com apoio de IA, com links para as fontes originais e notas sobre como os resultados foram testados. Oferece uma API e um endpoint MCP somente para leitura."
+      },
+      "tags": [
+        "research-discovery",
+        "evidence",
+        "mcp"
+      ]
+    },
+    {
       "id": "autolabel",
       "name": "autolabel",
       "url": "https://github.com/refuel-ai/autolabel",
